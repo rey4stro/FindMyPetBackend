@@ -1,0 +1,17 @@
+[
+    {
+        "id": "162,24,175,16,28,217,182,107,103,98,147,228,49,244,235,172",
+        "name": "Jaime",
+        "userId": "0d11f376-e79a-408a-ad4c-b497d6631f5a",
+        "age": "5",
+        "type": "Cat",
+        "description": "Gris, le falta un colmillo",
+        "image": [
+            "img_user_6baec536eece4d369f51fcfad29c148d.jpeg",
+            "img_user_4948ce36364348ed8744792e3a27c286.jpeg"
+        ],
+        "race": "Criollo",
+        "gender": "Macho",
+        "home": false
+    }
+]
